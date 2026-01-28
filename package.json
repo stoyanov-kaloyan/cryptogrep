@@ -1,0 +1,22 @@
+{
+  "name": "cryptogrep",
+  "version": "0.1.0",
+  "description": "Explorer grepping tool: query Etherscan for address activity, token transfers, and surface concise signals.",
+  "main": "index.js",
+  "bin": {
+    "cryptogrep": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "run": "node index.js",
+    "test": "node test/test-cryptogrep-mocked.js"
+  },
+  "author": "kaloyan",
+  "license": "MIT",
+  "dependencies": {
+    "minimist": "^1.2.8"
+  },
+  "devDependencies": {
+    "nock": "^13.3.0"
+  }
+}
